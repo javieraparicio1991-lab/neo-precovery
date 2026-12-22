@@ -37,9 +37,14 @@ As of December 2026:
 | Searched, by highest risk rating | 40 |
 | With at least one search window | 32, with 61 windows |
 | **CADC search** (53 windows with an error of 10 arcminutes or less) | **Complete: no images found** |
-| **ZTF search** (10 windows) | **In progress** |
+| **ZTF search**, windows up to 2025 (6) | **Complete: no images found** |
+| **ZTF search**, 2026 windows (4) | **Pending: images not public yet** |
 
-No precovery has been found yet. To check that an empty result means "no images" and not "broken search", the same code runs on two known objects:
+No precovery has been found yet. In most of the six ZTF windows the asteroid was too far south or too close to the Sun for the telescope.
+
+**Next up: 2026 OD.** It was well placed for ZTF for about two weeks before its discovery, but when checked on 22 December 2026 the public images of that part of the sky ended in March 2026. The search needs to be repeated once newer data is released.
+
+To check that an empty result means "no images" and not "broken search", the same code runs on two known objects:
 
 | Control | Archive | Images covering the predicted position |
 |---|---|---|
@@ -75,6 +80,7 @@ The archives can be slow, so steps 3 and 4 may take a long time. Code comments a
 
 - An image on the list **covers the predicted position**; it does not prove the asteroid is visible in it. Someone still has to inspect it.
 - It does not download or analyze the images themselves.
+- Step 4 does not warn when a window is too recent to have public images: it just reports zero.
 - Windows can fall before or after the discovery. Only the earlier ones are precoveries in the strict sense.
 - Positions are computed from the center of the Earth, with a margin for parallax.
 

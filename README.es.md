@@ -37,9 +37,14 @@ En diciembre de 2026:
 | Buscados, por mayor nivel de riesgo | 40 |
 | Con alguna ventana de búsqueda | 32, con 61 ventanas |
 | **Búsqueda en CADC** (53 ventanas con error de 10 minutos de arco o menos) | **Completa: ninguna imagen** |
-| **Búsqueda en ZTF** (10 ventanas) | **En curso** |
+| **Búsqueda en ZTF**, ventanas hasta 2025 (6) | **Completa: ninguna imagen** |
+| **Búsqueda en ZTF**, ventanas de 2026 (4) | **Pendiente: las imágenes aún no son públicas** |
 
-Todavía no se ha encontrado ninguna *precovery*. Para comprobar que un resultado vacío significa "no hay imágenes" y no "la búsqueda está rota", el mismo código se ejecuta con dos objetos conocidos:
+Todavía no se ha encontrado ninguna *precovery*. En la mayoría de las seis ventanas de ZTF, el asteroide estaba demasiado al sur o demasiado cerca del Sol para el telescopio.
+
+**El siguiente: 2026 OD.** Estuvo bien situado para ZTF unas dos semanas antes de su descubrimiento, pero al comprobarlo el 22 de diciembre de 2026 las imágenes públicas de esa zona del cielo terminaban en marzo de 2026. Hay que repetir la búsqueda cuando se publiquen datos más recientes.
+
+Para comprobar que un resultado vacío significa "no hay imágenes" y no "la búsqueda está rota", el mismo código se ejecuta con dos objetos conocidos:
 
 | Control | Archivo | Imágenes que cubren la posición prevista |
 |---|---|---|
@@ -75,6 +80,7 @@ Los archivos pueden responder despacio, así que los pasos 3 y 4 pueden tardar m
 
 - Una imagen de la lista **cubre la posición prevista**; eso no demuestra que el asteroide se vea en ella. Alguien tiene que revisarla.
 - No descarga ni analiza las imágenes.
+- El paso 4 no avisa si una ventana es demasiado reciente para tener imágenes públicas: solo da cero.
 - Las ventanas pueden ser anteriores o posteriores al descubrimiento. Solo las anteriores son *precovery* en sentido estricto.
 - Las posiciones se calculan desde el centro de la Tierra, con un margen por el paralaje.
 
